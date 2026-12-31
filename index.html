@@ -1,1 +1,22 @@
-<!doctype html><html><body>ok</body></html>
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>音高 / 泛音 / 共振峰分析器</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>音高 / 泛音 / 共振峰分析器</header>
+<div id="status">未开始。点击“开始”并允许麦克风权限。</div>
+<canvas id="spec"></canvas>
+<div id="readout">音高 f0: -- ｜ 共振峰估计: --</div>
+<div class="controls">
+  <button id="startBtn">开始</button>
+  <button id="stopBtn" class="stop" disabled>停止</button>
+  <label><input type="checkbox" id="harm" checked> 显示谐波/泛音</label>
+</div>
+<div class="note">说明：共振峰是“频谱包络峰值”的简化估计，适合观察元音/共鸣变化，不是医学或严格 LPC 分析。所有音频都在浏览器本地处理，不上传。手机浏览器通常要求 HTTPS 才能使用麦克风。</div>
+<script src="app.js"></script>
+</body>
+</html>
